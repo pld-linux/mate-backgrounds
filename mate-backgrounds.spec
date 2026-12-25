@@ -5,7 +5,8 @@ Version:	1.28.0
 Release:	1
 License:	GPL v2+
 Group:		Themes
-Source0:	https://pub.mate-desktop.org/releases/1.28/%{name}-%{version}.tar.xz
+#Source0Download: https://github.com/mate-desktop/mate-backgrounds/releases
+Source0:	https://github.com/mate-desktop/mate-backgrounds/releases/download/v%{version}/%{name}-%{version}.tar.xz
 # Source0-md5:	0da8d4d3de5f4dacf66c73a7f7a3452f
 URL:		https://mate-desktop.org/
 BuildRequires:	gettext-tools >= 0.19.8
